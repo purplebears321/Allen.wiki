@@ -3,4 +3,4 @@
 ### Test Prep + Participation
 - [Test Prep Participation 1]()
 ### Code Tangibles
-- 
+- [Code Tangibles 1](https://github.com/purplebears321/Allen/wiki/Code-Tangibles-1)
